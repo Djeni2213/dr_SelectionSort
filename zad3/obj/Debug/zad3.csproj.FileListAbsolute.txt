@@ -1,0 +1,7 @@
+D:\school\Djeni 10a\Programirane\dr_Selection_sort\zad3\bin\Debug\zad3.exe.config
+D:\school\Djeni 10a\Programirane\dr_Selection_sort\zad3\bin\Debug\zad3.exe
+D:\school\Djeni 10a\Programirane\dr_Selection_sort\zad3\bin\Debug\zad3.pdb
+D:\school\Djeni 10a\Programirane\dr_Selection_sort\zad3\obj\Debug\zad3.csproj.AssemblyReference.cache
+D:\school\Djeni 10a\Programirane\dr_Selection_sort\zad3\obj\Debug\zad3.csproj.CoreCompileInputs.cache
+D:\school\Djeni 10a\Programirane\dr_Selection_sort\zad3\obj\Debug\zad3.exe
+D:\school\Djeni 10a\Programirane\dr_Selection_sort\zad3\obj\Debug\zad3.pdb

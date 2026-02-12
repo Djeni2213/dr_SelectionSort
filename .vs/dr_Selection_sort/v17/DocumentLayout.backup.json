@@ -1,0 +1,120 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\school\\Djeni 10a\\Programirane\\dr_Selection_sort\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8444C0B7-98E3-4F28-9E9F-9B96E17D48BE}|zad5\\zad5.csproj|D:\\school\\Djeni 10a\\Programirane\\dr_Selection_sort\\zad5\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8444C0B7-98E3-4F28-9E9F-9B96E17D48BE}|zad5\\zad5.csproj|solutionrelative:zad5\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8569F489-8FEA-4014-9C34-2E2D417398F9}|zad6\\zad6.csproj|D:\\school\\Djeni 10a\\Programirane\\dr_Selection_sort\\zad6\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8569F489-8FEA-4014-9C34-2E2D417398F9}|zad6\\zad6.csproj|solutionrelative:zad6\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D45BAF36-19F5-431C-B342-E5DBC3B78E21}|zad4\\zad4.csproj|d:\\school\\djeni 10a\\programirane\\dr_selection_sort\\zad4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D45BAF36-19F5-431C-B342-E5DBC3B78E21}|zad4\\zad4.csproj|solutionrelative:zad4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7CD7C50-BAE8-4D15-A224-9D3B3FDFB52F}|zad1\\zad1.csproj|D:\\school\\Djeni 10a\\Programirane\\dr_Selection_sort\\zad1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C7CD7C50-BAE8-4D15-A224-9D3B3FDFB52F}|zad1\\zad1.csproj|solutionrelative:zad1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13E1E97D-282E-4242-B808-964ADCC59C93}|zad3\\zad3.csproj|D:\\school\\Djeni 10a\\Programirane\\dr_Selection_sort\\zad3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13E1E97D-282E-4242-B808-964ADCC59C93}|zad3\\zad3.csproj|solutionrelative:zad3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1FF2F387-8983-499D-AEA9-8FE4F512ADF0}|zad2\\zad2.csproj|D:\\school\\Djeni 10a\\Programirane\\dr_Selection_sort\\zad2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1FF2F387-8983-499D-AEA9-8FE4F512ADF0}|zad2\\zad2.csproj|solutionrelative:zad2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\school\\Djeni 10a\\Programirane\\dr_Selection_sort\\zad6\\Program.cs",
+              "RelativeDocumentMoniker": "zad6\\Program.cs",
+              "ToolTip": "D:\\school\\Djeni 10a\\Programirane\\dr_Selection_sort\\zad6\\Program.cs",
+              "RelativeToolTip": "zad6\\Program.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAAwB0AAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T19:35:27.842Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\school\\Djeni 10a\\Programirane\\dr_Selection_sort\\zad5\\Program.cs",
+              "RelativeDocumentMoniker": "zad5\\Program.cs",
+              "ToolTip": "D:\\school\\Djeni 10a\\Programirane\\dr_Selection_sort\\zad5\\Program.cs",
+              "RelativeToolTip": "zad5\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABkAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T19:35:19.239Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\school\\Djeni 10a\\Programirane\\dr_Selection_sort\\zad4\\Program.cs",
+              "RelativeDocumentMoniker": "zad4\\Program.cs",
+              "ToolTip": "D:\\school\\Djeni 10a\\Programirane\\dr_Selection_sort\\zad4\\Program.cs",
+              "RelativeToolTip": "zad4\\Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAB4AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T19:34:13.187Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\school\\Djeni 10a\\Programirane\\dr_Selection_sort\\zad3\\Program.cs",
+              "RelativeDocumentMoniker": "zad3\\Program.cs",
+              "ToolTip": "D:\\school\\Djeni 10a\\Programirane\\dr_Selection_sort\\zad3\\Program.cs",
+              "RelativeToolTip": "zad3\\Program.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAIwCwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T19:52:50.762Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\school\\Djeni 10a\\Programirane\\dr_Selection_sort\\zad2\\Program.cs",
+              "RelativeDocumentMoniker": "zad2\\Program.cs",
+              "ToolTip": "D:\\school\\Djeni 10a\\Programirane\\dr_Selection_sort\\zad2\\Program.cs",
+              "RelativeToolTip": "zad2\\Program.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAowCAAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T19:50:34.745Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\school\\Djeni 10a\\Programirane\\dr_Selection_sort\\zad1\\Program.cs",
+              "RelativeDocumentMoniker": "zad1\\Program.cs",
+              "ToolTip": "D:\\school\\Djeni 10a\\Programirane\\dr_Selection_sort\\zad1\\Program.cs",
+              "RelativeToolTip": "zad1\\Program.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAqwCgAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T19:38:39.322Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
